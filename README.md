@@ -33,3 +33,7 @@ Needs Bun.
 - `src/components/spring-lab/`: bench, controls, curve and code strip
 - `src/spring/`: the maths, `linear()` export, JavaScript export and URL handling
 - `src/styles.css`: styles
+
+## Author
+
+Built by [Sahil Siddiqui](https://sahilsiddiqui.xyz/), senior frontend developer.

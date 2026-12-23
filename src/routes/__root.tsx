@@ -54,7 +54,7 @@ export const Route = createRootRoute({
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Spring Lab" },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { name: "author", content: "Sahil Siddiqui" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

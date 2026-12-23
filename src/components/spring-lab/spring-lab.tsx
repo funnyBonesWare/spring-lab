@@ -58,6 +58,13 @@ export function SpringLab() {
         </div>
       </div>
       <CodeStrip spring={settings} />
+      <footer className="lab-footer">
+        <p>
+          Built by <a href="https://sahilsiddiqui.xyz/">Sahil Siddiqui</a>, senior frontend
+          developer
+        </p>
+        <a href="https://github.com/funnyBonesWare/spring-lab">Code</a>
+      </footer>
     </main>
   );
 }

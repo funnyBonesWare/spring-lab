@@ -105,6 +105,20 @@ h1 {
   font-size: 41px;
   line-height: 1;
 }
+.lab-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 22px;
+  margin-top: 28px;
+}
+.lab-footer a {
+  display: inline-block;
+  padding: 6px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .lab-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.85fr) minmax(320px, 1fr);
